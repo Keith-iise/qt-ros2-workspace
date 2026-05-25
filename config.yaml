@@ -1,0 +1,8 @@
+always_on_top: false
+build_type: auto
+last_selected_packages: []
+parallel_workers: 12
+symlink_install: true
+theme: light
+type: auto
+workspace_path: /home/jockey/workspase/task/synaGO_ws_xingdongback/synaGO_ws
